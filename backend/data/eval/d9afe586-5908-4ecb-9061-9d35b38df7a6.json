@@ -1,0 +1,10 @@
+{
+  "runId": "d9afe586-5908-4ecb-9061-9d35b38df7a6",
+  "status": "FAILED",
+  "datasetVersion": "v1",
+  "metrics": null,
+  "perQuestion": [],
+  "createdAt": "2026-12-04T00:36:55.306018Z",
+  "error": "All LLM providers failed: Client error '403 Forbidden' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=***",
+  "extra": {}
+}

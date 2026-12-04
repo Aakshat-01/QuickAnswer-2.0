@@ -1,0 +1,683 @@
+{
+  "runId": "643988d2-66ab-439e-8780-0d599e94c7fc",
+  "status": "COMPLETED",
+  "datasetVersion": "v1",
+  "metrics": {
+    "retrievalRecallAt5": 0.8947,
+    "citationAccuracy": 0.8947,
+    "groundedness": 0.56,
+    "refusalAccuracy": 1.0,
+    "p50LatencyMs": 1679.0,
+    "p95LatencyMs": 6279.25,
+    "avgWouldBeCostUsd": 0.000077,
+    "actualCostInr": 0.0,
+    "totalQuestions": 30
+  },
+  "perQuestion": [
+    {
+      "document": "attention_paper.pdf",
+      "question": "How many identical layers does the Transformer encoder stack contain?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        3
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "The Transformer encoder stack contains **six identical layers**[1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 7453,
+      "wouldBeCostUsd": 0.000057,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What two sub-layers are inside each Transformer encoder layer?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        3
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "Each Transformer encoder layer contains two sub‑layers: a **multi‑head self‑attention** sub‑layer and a **position‑wise fully connected feed‑forward** network. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 1500,
+      "wouldBeCostUsd": 0.000079,
+      "passed": false
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "Why does scaled dot-product attention divide by the square root of d_k?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "Scaled dot‑product attention divides by the square root of \\(d_k\\) to keep the dot‑product values from becoming too large. When \\(d_k\\) is large, the raw dot products can grow in magnitude, pushing the softmax into regions where its gradients are extremely small. Dividing by \\(\\sqrt{d_k}\\) normalises the scale and stabilises training. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 5952,
+      "wouldBeCostUsd": 0.000098,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "How many parallel attention heads and what d_model dimension are used?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2,
+        1,
+        3
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "The Transformer uses **8 parallel attention heads** and a **\\(d_{\\text{model}}\\) dimension of 512**[1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 1546,
+      "wouldBeCostUsd": 0.00008,
+      "passed": false
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What optimizer and beta hyperparameters were used to train the Transformer?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3,
+        1,
+        4
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "The Transformer was trained with the Adam optimizer, using the hyper‑parameters β₁ = 0.9 and β₂ = 0.98[1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 1718,
+      "wouldBeCostUsd": 0.000089,
+      "passed": false
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "How many warmup steps were used for the learning rate schedule?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": false,
+      "citationAccuracy": 0.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 62,
+      "wouldBeCostUsd": 0.0,
+      "passed": false
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What BLEU score did the big Transformer achieve on WMT 2014 English-to-German?",
+      "type": "factual",
+      "expectedPages": [
+        4
+      ],
+      "retrievedPages": [
+        4,
+        3,
+        1
+      ],
+      "citedPages": [
+        4
+      ],
+      "answer": "The big Transformer achieved a BLEU score of **28.4** on the WMT 2014 English‑to‑German translation task. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1921,
+      "wouldBeCostUsd": 0.000082,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "Combine the encoder architecture and positional encoding details to explain how sequence order is preserved without recurrence.",
+      "type": "multi-hop",
+      "expectedPages": [
+        1,
+        3
+      ],
+      "retrievedPages": [
+        3,
+        1
+      ],
+      "citedPages": [
+        3,
+        1
+      ],
+      "answer": "The Transformer preserves the order of a sequence without using recurrence by **adding explicit positional information to the token embeddings** and by **processing all tokens in parallel through self‑attention layers**.\n\n1. **Positional encodings**  \n   * Sine and cosine functions of varying frequencies are added to the input embeddings at the bottom of both the encoder and decoder stacks.  \n   * These encodings give each position a unique, continuous representation that the model can use to distinguish token order. [1]\n\n2. **Encoder architecture**  \n   * The encoder is a stack of six identical layers.  \n   * Each layer contains a multi‑head self‑attention sub‑layer followed by a position‑wise fully‑connected feed‑forward network.  \n   * Residual connections and layer normalization are applied around each sub‑layer, allowing the model to learn how to combine the positional signals with the content of the tokens. [2]\n\nBecause the self‑attention mechanism can attend to any pair of positions, the added positional encodings provide the necessary order information. Thus, the Transformer can capture sequence order while processing all tokens in parallel, eliminating the need for recurrent or convolutional structures.",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1952,
+      "wouldBeCostUsd": 0.000171,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What hardware, training duration, and regularization settings produced the 41.8 BLEU English-to-French result?",
+      "type": "multi-hop",
+      "expectedPages": [
+        4
+      ],
+      "retrievedPages": [
+        4,
+        3
+      ],
+      "citedPages": [
+        4
+      ],
+      "answer": "The 41.8 BLEU score on the WMT 2014 English‑to‑French task was achieved with the following setup:\n\n| Item | Detail |\n|------|--------|\n| **Hardware** | 8 NVIDIA P100 GPUs |\n| **Training duration** | 3.5 days |\n| **Regularization** | Dropout 0.1 on the output of each sub‑layer and label‑smoothing with εₗₛ = 0.1 | [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 1766,
+      "wouldBeCostUsd": 0.000138,
+      "passed": false
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What was the exact financial training budget in US dollars reported in the paper?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 77,
+      "wouldBeCostUsd": 0.0,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "Which tokenizer vocabulary file URL was hosted for the Spanish-to-Italian experiments?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 47,
+      "wouldBeCostUsd": 0.0,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "How long must a full-time employee complete onboarding before becoming eligible for remote work?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        3
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "Full‑time employees must complete a 90‑day onboarding period before they become eligible for remote work arrangements. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1702,
+      "wouldBeCostUsd": 0.000061,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What are the mandatory core collaboration hours for remote employees?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        3,
+        2
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "Remote employees must maintain core collaboration hours between **10:00 AM and 3:00 PM** in their assigned team timezone for synchronous standups and design reviews. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 2062,
+      "wouldBeCostUsd": 0.000082,
+      "passed": false
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What is the one-time home office setup stipend and monthly internet allowance?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2,
+        3
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "The company provides a one‑time home office setup stipend of **$500 USD** and a monthly internet allowance of **$40 USD**. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1656,
+      "wouldBeCostUsd": 0.000067,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What laptop security requirements apply to remote workers?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2,
+        1
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "Remote workers must use company‑issued laptops that meet the following security requirements:  \n- Full‑disk encryption enabled  \n- Automatic screen lock after 5 minutes of inactivity  \n- VPN access required when connecting from public Wi‑Fi networks[1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 2422,
+      "wouldBeCostUsd": 0.000086,
+      "passed": false
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "How many days of PTO and public holidays do employees receive per year?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "Employees receive **20 days of paid time off (PTO) per calendar year** and **10 paid public holidays** each year. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1437,
+      "wouldBeCostUsd": 0.000058,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What is the maximum nightly hotel reimbursement and reimbursement turnaround time for offsites?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3,
+        2,
+        1
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "The maximum nightly hotel reimbursement for remote employees traveling to quarterly company offsites is **$220 per night** [1]. Reimbursement is processed within **14 business days** of submitting receipts [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 1641,
+      "wouldBeCostUsd": 0.000083,
+      "passed": false
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "Summarize both the eligibility rules and the security controls required to work remotely.",
+      "type": "multi-hop",
+      "expectedPages": [
+        1,
+        2
+      ],
+      "retrievedPages": [
+        1
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "**Eligibility Rules for Remote Work**\n\n- Full‑time engineering and product employees who have completed their 90‑day onboarding period are eligible for hybrid or fully remote work arrangements with manager approval. [1]\n\n**Security Controls Required to Work Remotely**\n\n- The provided document excerpts do not cover any security controls required for remote work. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1437,
+      "wouldBeCostUsd": 0.000076,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "How much total stipend does an employee get in year one including setup and 12 months of internet, and when are offsite expenses reimbursed?",
+      "type": "multi-hop",
+      "expectedPages": [
+        2,
+        3
+      ],
+      "retrievedPages": [
+        2,
+        3
+      ],
+      "citedPages": [
+        2,
+        3
+      ],
+      "answer": "An employee receives a total of **$980** in year one: a one‑time $500 home‑office setup stipend plus $40 per month for 12 months of high‑speed internet ($480) [1].  \n\nOff‑site travel expenses (economy airfare and hotel stays up to $220 per night) are reimbursed **within 14 business days** of submitting receipts [2].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 1531,
+      "wouldBeCostUsd": 0.000103,
+      "passed": false
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What dental insurance provider and deductible tiers are covered under this policy?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 46,
+      "wouldBeCostUsd": 0.0,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What is the company's stock option vesting schedule for senior directors?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [
+        1
+      ],
+      "citedPages": [],
+      "answer": "The provided document does not contain enough information to answer this question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 3985,
+      "wouldBeCostUsd": 0.000086,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "What is a partial failure in distributed systems?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        2,
+        3
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "A partial failure in a distributed system is when some nodes or network links fail while other parts of the system continue to operate normally. This contrasts with single‑machine programs that typically crash completely or succeed fully. Partial failures can involve node crashes, recoveries, or even arbitrary (Byzantine) behavior, and they are a common fault model in distributed environments. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 2936,
+      "wouldBeCostUsd": 0.000094,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "Name the three common fault models mentioned in Chapter 1.",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        2
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "The three common fault models mentioned in Chapter 1 are:\n\n- **Crash‑stop**  \n- **Crash‑recovery**  \n- **Byzantine faults**  \n\n[1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 2110,
+      "wouldBeCostUsd": 0.00008,
+      "passed": false
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "Into what three sub-problems does Raft decompose consensus?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "Raft decomposes consensus into three sub‑problems: leader election, log replication, and safety. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1733,
+      "wouldBeCostUsd": 0.000059,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "How many simultaneous node failures can a 5-node Raft cluster tolerate?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2,
+        1
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "A 5‑node Raft cluster can tolerate up to **two simultaneous node failures** while still preserving quorum. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1437,
+      "wouldBeCostUsd": 0.000066,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "According to the CAP theorem, what choice must a distributed data store make during a network partition?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3,
+        2
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "During a network partition, a distributed data store must choose between linearizable consistency (C) and total availability (A) [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1437,
+      "wouldBeCostUsd": 0.000063,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "What conflict reconciliation techniques are used by available systems?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        2,
+        1
+      ],
+      "citedPages": [],
+      "answer": "The provided document does not contain enough information to answer this question.",
+      "recallHit": false,
+      "citationAccuracy": 0.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 3110,
+      "wouldBeCostUsd": 0.000108,
+      "passed": false
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "How do partial failures relate to the CAP theorem's partition trade-off?",
+      "type": "multi-hop",
+      "expectedPages": [
+        1,
+        3
+      ],
+      "retrievedPages": [
+        3,
+        1
+      ],
+      "citedPages": [
+        3,
+        1
+      ],
+      "answer": "Partial failures are the type of fault that can create a network partition, which is the “P” in the CAP theorem. When some nodes or network links fail while others keep operating, the system is effectively split into two or more groups that cannot communicate with each other. This partition forces the distributed data store to choose between maintaining linearizable consistency (C) or keeping the system available (A) for all clients. In other words, the presence of partial failures that lead to a partition is what triggers the CAP trade‑off: the system must either reject writes on the minority side to preserve consistency or accept writes and later reconcile conflicts to remain available. [1][2]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 6547,
+      "wouldBeCostUsd": 0.000116,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "Compare Raft's quorum tolerance with how consistent systems behave on the minority side of a partition.",
+      "type": "multi-hop",
+      "expectedPages": [
+        2,
+        3
+      ],
+      "retrievedPages": [
+        2,
+        3,
+        1
+      ],
+      "citedPages": [
+        2,
+        3
+      ],
+      "answer": "Raft’s quorum tolerance is expressed in terms of the number of nodes that can fail while still maintaining a majority (quorum) of operational nodes. In a cluster of \\(2f+1\\) nodes, Raft can tolerate up to \\(f\\) crash failures; for example, a 5‑node cluster can survive two simultaneous node failures and still preserve quorum and progress [1].\n\nConsistent systems that prioritize linearizable consistency behave differently during a network partition. When the network splits, the minority side of the partition cannot form a quorum and therefore must reject any writes that would violate consistency. These systems refuse to accept updates on the minority side, ensuring that only the majority side can commit changes until the partition heals [2].\n\n**Key differences**\n\n| Aspect | Raft (quorum tolerance) | Consistent systems on minority side |\n|--------|--------------------------|-------------------------------------|\n| **Failure model** | Tolerates up to \\(f\\) crash failures in a \\(2f+1\\) node cluster | Rejects writes when the node cannot form a majority |\n| **Behavior during partition** | If a minority of nodes crash, the remaining majority can still elect a leader and replicate logs | Minority side must refuse writes to preserve linearizability |\n| **Goal** | Maintain availability and progress as long as a quorum exists | Preserve strict consistency at the cost of availability on the minority side |\n\nThus, while Raft’s quorum tolerance focuses on how many crashes a cluster can absorb while still functioning, consistent systems explicitly deny operations on the minority side of a partition to avoid violating consistency guarantees.",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 1436,
+      "wouldBeCostUsd": 0.000232,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "What exact Paxos disk fsync latency benchmarks are listed for NVMe drives?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 62,
+      "wouldBeCostUsd": 0.0,
+      "passed": true
+    }
+  ],
+  "createdAt": "2026-12-03T18:01:14.879458Z",
+  "error": null,
+  "extra": {}
+}

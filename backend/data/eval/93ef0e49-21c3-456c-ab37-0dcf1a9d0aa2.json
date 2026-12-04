@@ -1,0 +1,672 @@
+{
+  "runId": "93ef0e49-21c3-456c-ab37-0dcf1a9d0aa2",
+  "status": "COMPLETED",
+  "datasetVersion": "v1",
+  "metrics": {
+    "retrievalRecallAt5": 1.0,
+    "citationAccuracy": 1.0,
+    "groundedness": 0.84,
+    "refusalAccuracy": 1.0,
+    "p50LatencyMs": 3210.5,
+    "p95LatencyMs": 10761.7,
+    "avgWouldBeCostUsd": 0.000181,
+    "actualCostInr": 0.0,
+    "totalQuestions": 30
+  },
+  "perQuestion": [
+    {
+      "document": "attention_paper.pdf",
+      "question": "How many identical layers does the Transformer encoder stack contain?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        3
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "The Transformer encoder stack contains 6 identical layers. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 12766,
+      "wouldBeCostUsd": 0.00013099999999999999,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What two sub-layers are inside each Transformer encoder layer?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        3
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "Each Transformer encoder layer contains a multi‑head self‑attention sub‑layer and a position‑wise fully connected feed‑forward network [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 7531,
+      "wouldBeCostUsd": 0.000163,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "Why does scaled dot-product attention divide by the square root of d_k?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "Scaled dot‑product attention divides by the square root of \\(d_k\\) to prevent the dot products from growing large in magnitude when \\(d_k\\) is large, which would push the softmax function into regions with extremely small gradients [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 3812,
+      "wouldBeCostUsd": 0.00017900000000000001,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "How many parallel attention heads and what d_model dimension are used?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2,
+        1
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "The model uses **8 parallel attention heads** and a **d_model dimension of 512** [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 4264,
+      "wouldBeCostUsd": 0.000187,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What optimizer and beta hyperparameters were used to train the Transformer?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3,
+        1,
+        4
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "The Transformer was trained using the Adam optimizer with beta1 = 0.9 and beta2 = 0.98 [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 6312,
+      "wouldBeCostUsd": 0.00018800000000000002,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "How many warmup steps were used for the learning rate schedule?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "The learning rate was warmed up over the first 4,000 steps. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 3563,
+      "wouldBeCostUsd": 0.000143,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What BLEU score did the big Transformer achieve on WMT 2014 English-to-German?",
+      "type": "factual",
+      "expectedPages": [
+        4
+      ],
+      "retrievedPages": [
+        4,
+        3,
+        1
+      ],
+      "citedPages": [
+        4
+      ],
+      "answer": "The big Transformer achieved a BLEU score of 28.4 on the WMT 2014 English‑to‑German translation task [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 2641,
+      "wouldBeCostUsd": 0.000196,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "Combine the encoder architecture and positional encoding details to explain how sequence order is preserved without recurrence.",
+      "type": "multi-hop",
+      "expectedPages": [
+        1,
+        3
+      ],
+      "retrievedPages": [
+        3,
+        1
+      ],
+      "citedPages": [],
+      "answer": "I could not find information about that in the uploaded file.",
+      "recallHit": true,
+      "citationAccuracy": 0.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 19577,
+      "wouldBeCostUsd": 0.0007650000000000001,
+      "passed": false
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What hardware, training duration, and regularization settings produced the 41.8 BLEU English-to-French result?",
+      "type": "multi-hop",
+      "expectedPages": [
+        4
+      ],
+      "retrievedPages": [
+        4,
+        3
+      ],
+      "citedPages": [
+        4
+      ],
+      "answer": "The 41.8 BLEU score on the WMT 2014 English‑to‑French task was achieved after training for 3.5 days on 8 P100 GPUs, with dropout of 0.1 applied to the output of each sub‑layer and label smoothing of ε_ls = 0.1 during training [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 5562,
+      "wouldBeCostUsd": 0.000241,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "What was the exact financial training budget in US dollars reported in the paper?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 63,
+      "wouldBeCostUsd": 0.0,
+      "passed": true
+    },
+    {
+      "document": "attention_paper.pdf",
+      "question": "Which tokenizer vocabulary file URL was hosted for the Spanish-to-Italian experiments?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 31,
+      "wouldBeCostUsd": 0.0,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "How long must a full-time employee complete onboarding before becoming eligible for remote work?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        3
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "Full‑time engineering and product employees must complete a 90‑day onboarding period before they are eligible for hybrid or fully remote work arrangements with manager approval. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 4062,
+      "wouldBeCostUsd": 0.000154,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What are the mandatory core collaboration hours for remote employees?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        3
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "Remote employees must maintain core collaboration hours between 10:00 AM and 3:00 PM in their assigned team timezone for synchronous standups and design reviews. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 2406,
+      "wouldBeCostUsd": 0.000167,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What is the one-time home office setup stipend and monthly internet allowance?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2,
+        3
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "The one‑time home office setup stipend is $500 USD, and the monthly internet allowance is $40 USD [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 3750,
+      "wouldBeCostUsd": 0.000183,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What laptop security requirements apply to remote workers?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "Remote workers must use company‑issued laptops that employ full‑disk encryption, automatically lock the screen after 5 minutes of inactivity, and connect via VPN when accessing the network from public Wi‑Fi networks. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 2875,
+      "wouldBeCostUsd": 0.00017,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "How many days of PTO and public holidays do employees receive per year?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "Employees accrue 20 days of paid time off (PTO) per calendar year and 10 paid public holidays [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 2733,
+      "wouldBeCostUsd": 0.00014199999999999998,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What is the maximum nightly hotel reimbursement and reimbursement turnaround time for offsites?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "The maximum nightly hotel reimbursement for offsite travel is $220 per night, and the reimbursement is processed within 14 business days of submitting receipts. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 3360,
+      "wouldBeCostUsd": 0.00017900000000000001,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "Summarize both the eligibility rules and the security controls required to work remotely.",
+      "type": "multi-hop",
+      "expectedPages": [
+        1,
+        2
+      ],
+      "retrievedPages": [
+        1
+      ],
+      "citedPages": [],
+      "answer": "Eligibility rules for remote work: Full‑time engineering and product employees who have completed their 90‑day onboarding period are eligible for hybrid or fully remote work arrangements with manager approval. All remote employees must maintain core collaboration hours between 10:00 AM and 3:00 PM in their assigned team timezone for synchronous standups and design reviews. [1] The document does not cover any security controls required to work remotely.",
+      "recallHit": true,
+      "citationAccuracy": 0.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 1125,
+      "wouldBeCostUsd": 0.000097,
+      "passed": false
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "How much total stipend does an employee get in year one including setup and 12 months of internet, and when are offsite expenses reimbursed?",
+      "type": "multi-hop",
+      "expectedPages": [
+        2,
+        3
+      ],
+      "retrievedPages": [
+        2,
+        3
+      ],
+      "citedPages": [
+        2,
+        3
+      ],
+      "answer": "The total stipend in year one is $500 + ($40 × 12) = $980 [1]. Off‑site expenses are reimbursed within 14 business days of submitting receipts [2].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 3218,
+      "wouldBeCostUsd": 0.000231,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What dental insurance provider and deductible tiers are covered under this policy?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 46,
+      "wouldBeCostUsd": 0.0,
+      "passed": true
+    },
+    {
+      "document": "remote_work_policy.pdf",
+      "question": "What is the company's stock option vesting schedule for senior directors?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 14,
+      "wouldBeCostUsd": 0.0,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "What is a partial failure in distributed systems?",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1,
+        3,
+        2
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "A partial failure in distributed systems is when some nodes or network links fail while others continue operating, unlike single‑machine programs that typically crash cleanly or succeed [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 3141,
+      "wouldBeCostUsd": 0.00017099999999999998,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "Name the three common fault models mentioned in Chapter 1.",
+      "type": "factual",
+      "expectedPages": [
+        1
+      ],
+      "retrievedPages": [
+        1
+      ],
+      "citedPages": [
+        1
+      ],
+      "answer": "The three common fault models mentioned are crash‑stop, crash‑recovery, and Byzantine faults. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 2563,
+      "wouldBeCostUsd": 0.000123,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "Into what three sub-problems does Raft decompose consensus?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "Raft decomposes consensus into three sub‑problems: leader election, log replication, and safety. [1]",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 3203,
+      "wouldBeCostUsd": 0.000138,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "How many simultaneous node failures can a 5-node Raft cluster tolerate?",
+      "type": "factual",
+      "expectedPages": [
+        2
+      ],
+      "retrievedPages": [
+        2,
+        1
+      ],
+      "citedPages": [
+        2
+      ],
+      "answer": "A 5‑node Raft cluster can tolerate 2 simultaneous node failures while preserving quorum [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 2562,
+      "wouldBeCostUsd": 0.000143,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "According to the CAP theorem, what choice must a distributed data store make during a network partition?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "During a network partition, a distributed data store must choose between linearizable consistency (C) and total availability (A) [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 2421,
+      "wouldBeCostUsd": 0.00013,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "What conflict reconciliation techniques are used by available systems?",
+      "type": "factual",
+      "expectedPages": [
+        3
+      ],
+      "retrievedPages": [
+        3,
+        1
+      ],
+      "citedPages": [
+        3
+      ],
+      "answer": "Available systems reconcile conflicts later using techniques such as vector clocks or CRDTs [1].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 4000,
+      "wouldBeCostUsd": 0.000141,
+      "passed": false
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "How do partial failures relate to the CAP theorem's partition trade-off?",
+      "type": "multi-hop",
+      "expectedPages": [
+        1,
+        3
+      ],
+      "retrievedPages": [
+        3,
+        1
+      ],
+      "citedPages": [],
+      "answer": "I could not find information about that in the uploaded file.",
+      "recallHit": true,
+      "citationAccuracy": 0.0,
+      "groundedness": 0,
+      "refusalCorrect": null,
+      "latencyMs": 8312,
+      "wouldBeCostUsd": 0.000805,
+      "passed": false
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "Compare Raft's quorum tolerance with how consistent systems behave on the minority side of a partition.",
+      "type": "multi-hop",
+      "expectedPages": [
+        2,
+        3
+      ],
+      "retrievedPages": [
+        2,
+        3,
+        1
+      ],
+      "citedPages": [
+        2,
+        3
+      ],
+      "answer": "Raft tolerates up to f crash failures in a cluster of 2f + 1 nodes, so a 5‑node Raft cluster can survive two simultaneous node failures while still maintaining quorum [1].  \nIn contrast, a system that prioritizes consistency will reject writes on the minority side of a network partition, thereby preventing updates that could violate linearizability [2].",
+      "recallHit": true,
+      "citationAccuracy": 1.0,
+      "groundedness": 1,
+      "refusalCorrect": null,
+      "latencyMs": 4422,
+      "wouldBeCostUsd": 0.000257,
+      "passed": true
+    },
+    {
+      "document": "distributed_systems_ch1.pdf",
+      "question": "What exact Paxos disk fsync latency benchmarks are listed for NVMe drives?",
+      "type": "unanswerable",
+      "expectedPages": [],
+      "retrievedPages": [],
+      "citedPages": [],
+      "answer": "I could not find relevant information in the attached file(s) to answer that question.",
+      "recallHit": null,
+      "citationAccuracy": null,
+      "groundedness": null,
+      "refusalCorrect": true,
+      "latencyMs": 46,
+      "wouldBeCostUsd": 0.0,
+      "passed": true
+    }
+  ],
+  "createdAt": "2026-12-03T23:39:36.929225Z",
+  "error": null,
+  "extra": {}
+}
